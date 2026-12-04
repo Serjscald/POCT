@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "РОСТ / POCT",
+  "short_name": "РОСТ",
+  "lang": "ru",
+  "description": "Автономная космическая стратегия. Люди смертны. Династии сменяются. Герцогство вечно!",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#060a18",
+  "theme_color": "#11131b",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
