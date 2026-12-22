@@ -1,5 +1,5 @@
 {
-  "description": "21.12.2026 · Прямой вывод музыки и тема Гефестиона",
+  "description": "GOAL-007B · редакция 3 · Герцогство Вельрина",
   "display": "standalone",
   "icons": [
     {
@@ -15,8 +15,8 @@
   ],
   "id": "./index.html",
   "lang": "ru",
-  "name": "РОСТ · Голос Вселенной · GOAL-006D22c · RC1",
+  "name": "РОСТ · Новый облик герцогства · GOAL-007B · редакция 3",
   "scope": "./",
-  "short_name": "РОСТ D22c",
+  "short_name": "РОСТ 007B",
   "start_url": "./index.html"
 }

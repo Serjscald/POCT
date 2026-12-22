@@ -1,9 +1,9 @@
 {
-  "build": "GOAL-006D22c",
+  "build": "GOAL-007B",
   "careerSchema": 1,
   "channel": "rost-d22",
-  "date": "2026-12-21",
-  "digest": "bf5b79866984a5f33009104a2b000514d9c53ed3116d6953d4341cfae30c9796",
-  "release": "RC1",
-  "revision": 2
+  "date": "2026-12-22",
+  "digest": "be98e4853fc57a790fa9dde34f7da7f259a62df317674f9703cf4c10df659c1b",
+  "release": "007B",
+  "revision": 3
 }
