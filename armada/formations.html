@@ -1,0 +1,1102 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>РОСТ · Великая армада · составы</title>
+<style>body{background:#0d1721;color:#eef3f6;font:17px/1.5 system-ui;max-width:42rem;margin:6vh auto;padding:1rem}article{padding:1rem;margin:12px 0;background:#192b39;border-radius:14px}h1{font-size:1.55rem}h2{font-size:1.1rem;margin:0}button,a{font:inherit;color:#b1e6d5}button{border:1px solid #6fa59e;background:#11252a;border-radius:10px;padding:.6rem 1rem;margin-top:.7rem;cursor:pointer}button:disabled{opacity:.68}</style>
+<main><small>РОСТ / ВЕЛИКАЯ АРМАДА</small><h1>Предбоевые составы</h1>
+<p>Выберите нужные составы. Каждый займёт один свободный слот «Великой армады». Занятые слоты останутся без изменений. Состояние боя не сохраняется.</p>
+<div id="items"></div><p role="status" id="status"></p>
+<a href="./index.html">Открыть конструктор и загрузить состав →</a></main>
+<script>
+const presets=[
+  {
+    "schema": 2,
+    "players": [
+      {
+        "id": 1,
+        "name": "Руслупер",
+        "form": "m"
+      },
+      {
+        "id": 2,
+        "name": "Мариша",
+        "form": "f"
+      },
+      {
+        "id": 3,
+        "name": "Игрок 3",
+        "form": "m"
+      },
+      {
+        "id": 4,
+        "name": "Игрок 4",
+        "form": "m"
+      },
+      {
+        "id": 5,
+        "name": "Игрок 5",
+        "form": "m"
+      },
+      {
+        "id": 6,
+        "name": "Игрок 6",
+        "form": "m"
+      }
+    ],
+    "name": "Руслупер и Мариша",
+    "speed": 24,
+    "sides": [
+      [
+        {
+          "id": "А1",
+          "side": 0,
+          "air": false,
+          "color": "green",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 1,
+          "step": 0,
+          "packet": true,
+          "x": -6900,
+          "y": -4700,
+          "h": 90
+        },
+        {
+          "id": "А2",
+          "side": 0,
+          "air": false,
+          "color": "blue",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 2,
+          "step": 0,
+          "packet": true,
+          "x": -6900,
+          "y": -500,
+          "h": 90
+        }
+      ],
+      [
+        {
+          "id": "Б1",
+          "side": 1,
+          "air": false,
+          "color": "red",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 0,
+          "step": 0,
+          "packet": true,
+          "x": 7300,
+          "y": -2100,
+          "h": 270
+        },
+        {
+          "id": "Б2",
+          "side": 1,
+          "air": false,
+          "color": "orange",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 0,
+          "step": 0,
+          "packet": true,
+          "x": 7900,
+          "y": 2100,
+          "h": 285
+        }
+      ]
+    ]
+  },
+  {
+    "schema": 2,
+    "players": [
+      {
+        "id": 1,
+        "name": "Руслупер",
+        "form": "m"
+      },
+      {
+        "id": 2,
+        "name": "Мариша",
+        "form": "f"
+      },
+      {
+        "id": 3,
+        "name": "Игрок 3",
+        "form": "m"
+      },
+      {
+        "id": 4,
+        "name": "Игрок 4",
+        "form": "m"
+      },
+      {
+        "id": 5,
+        "name": "Игрок 5",
+        "form": "m"
+      },
+      {
+        "id": 6,
+        "name": "Игрок 6",
+        "form": "m"
+      }
+    ],
+    "name": "Дуэль",
+    "speed": 24,
+    "sides": [
+      [
+        {
+          "id": "А1",
+          "side": 0,
+          "air": false,
+          "color": "green",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 1,
+          "step": 0,
+          "packet": true,
+          "x": -6900,
+          "y": -4700,
+          "h": 90
+        },
+        {
+          "id": "А2",
+          "side": 0,
+          "air": false,
+          "color": "blue",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 1,
+          "step": 0,
+          "packet": true,
+          "x": -6900,
+          "y": -500,
+          "h": 90
+        }
+      ],
+      [
+        {
+          "id": "Б1",
+          "side": 1,
+          "air": false,
+          "color": "red",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 2,
+          "step": 0,
+          "packet": true,
+          "x": 7300,
+          "y": -2100,
+          "h": 270
+        },
+        {
+          "id": "Б2",
+          "side": 1,
+          "air": false,
+          "color": "orange",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 2,
+          "step": 0,
+          "packet": true,
+          "x": 7900,
+          "y": 2100,
+          "h": 285
+        }
+      ]
+    ]
+  },
+  {
+    "schema": 2,
+    "players": [
+      {
+        "id": 1,
+        "name": "Руслупер",
+        "form": "m"
+      },
+      {
+        "id": 2,
+        "name": "Мариша",
+        "form": "f"
+      },
+      {
+        "id": 3,
+        "name": "Игрок 3",
+        "form": "m"
+      },
+      {
+        "id": 4,
+        "name": "Игрок 4",
+        "form": "m"
+      },
+      {
+        "id": 5,
+        "name": "Игрок 5",
+        "form": "m"
+      },
+      {
+        "id": 6,
+        "name": "Игрок 6",
+        "form": "m"
+      }
+    ],
+    "name": "Три на три",
+    "speed": 24,
+    "sides": [
+      [
+        {
+          "id": "А1",
+          "side": 0,
+          "air": false,
+          "color": "green",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship"
+            ],
+            [
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 1,
+          "step": 0,
+          "packet": true,
+          "x": -6900,
+          "y": -2950,
+          "h": 90
+        },
+        {
+          "id": "А2",
+          "side": 0,
+          "air": false,
+          "color": "blue",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship"
+            ],
+            [
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 2,
+          "step": 0,
+          "packet": true,
+          "x": -6900,
+          "y": 0,
+          "h": 90
+        },
+        {
+          "id": "А3",
+          "side": 0,
+          "air": false,
+          "color": "violet",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship"
+            ],
+            [
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 3,
+          "step": 0,
+          "packet": true,
+          "x": -6900,
+          "y": 2950,
+          "h": 90
+        }
+      ],
+      [
+        {
+          "id": "Б1",
+          "side": 1,
+          "air": false,
+          "color": "red",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship"
+            ],
+            [
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 4,
+          "step": 0,
+          "packet": true,
+          "x": 7300,
+          "y": -2950,
+          "h": 270
+        },
+        {
+          "id": "Б2",
+          "side": 1,
+          "air": false,
+          "color": "orange",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship"
+            ],
+            [
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 5,
+          "step": 0,
+          "packet": true,
+          "x": 7300,
+          "y": 0,
+          "h": 270
+        },
+        {
+          "id": "Б3",
+          "side": 1,
+          "air": false,
+          "color": "white",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship"
+            ],
+            [
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 6,
+          "step": 0,
+          "packet": true,
+          "x": 7300,
+          "y": 2950,
+          "h": 270
+        }
+      ]
+    ]
+  },
+  {
+    "schema": 2,
+    "players": [
+      {
+        "id": 1,
+        "name": "Руслупер",
+        "form": "m"
+      },
+      {
+        "id": 2,
+        "name": "Мариша",
+        "form": "f"
+      },
+      {
+        "id": 3,
+        "name": "Игрок 3",
+        "form": "m"
+      },
+      {
+        "id": 4,
+        "name": "Игрок 4",
+        "form": "m"
+      },
+      {
+        "id": 5,
+        "name": "Игрок 5",
+        "form": "m"
+      },
+      {
+        "id": 6,
+        "name": "Игрок 6",
+        "form": "m"
+      }
+    ],
+    "name": "Смешанные эскадры",
+    "speed": 24,
+    "sides": [
+      [
+        {
+          "id": "А1",
+          "side": 0,
+          "air": false,
+          "color": "green",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 1,
+          "step": 0,
+          "packet": true,
+          "x": -6900,
+          "y": -4700,
+          "h": 90
+        },
+        {
+          "id": "А2",
+          "side": 0,
+          "air": false,
+          "color": "blue",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 0,
+          "step": 0,
+          "packet": true,
+          "x": -6900,
+          "y": -500,
+          "h": 90
+        }
+      ],
+      [
+        {
+          "id": "Б1",
+          "side": 1,
+          "air": false,
+          "color": "red",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 2,
+          "step": 0,
+          "packet": true,
+          "x": 7300,
+          "y": -2100,
+          "h": 270
+        },
+        {
+          "id": "Б2",
+          "side": 1,
+          "air": false,
+          "color": "orange",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 0,
+          "step": 0,
+          "packet": true,
+          "x": 7900,
+          "y": 2100,
+          "h": 285
+        }
+      ]
+    ]
+  },
+  {
+    "schema": 2,
+    "players": [
+      {
+        "id": 1,
+        "name": "Руслупер",
+        "form": "m"
+      },
+      {
+        "id": 2,
+        "name": "Мариша",
+        "form": "f"
+      },
+      {
+        "id": 3,
+        "name": "Игрок 3",
+        "form": "m"
+      },
+      {
+        "id": 4,
+        "name": "Игрок 4",
+        "form": "m"
+      },
+      {
+        "id": 5,
+        "name": "Игрок 5",
+        "form": "m"
+      },
+      {
+        "id": 6,
+        "name": "Игрок 6",
+        "form": "m"
+      }
+    ],
+    "name": "Два дивизиона",
+    "speed": 24,
+    "sides": [
+      [
+        {
+          "id": "А1",
+          "side": 0,
+          "air": false,
+          "color": "green",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 1,
+          "step": 0,
+          "packet": true,
+          "x": -6900,
+          "y": -4700,
+          "h": 90
+        },
+        {
+          "id": "А2",
+          "side": 0,
+          "air": false,
+          "color": "blue",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 1,
+          "step": 0,
+          "packet": true,
+          "x": -6900,
+          "y": -500,
+          "h": 90
+        },
+        {
+          "id": "А4",
+          "side": 0,
+          "air": true,
+          "color": "air0",
+          "groups": [
+            [
+              "carrier",
+              "carrier",
+              "carrier",
+              "carrier"
+            ]
+          ],
+          "reserve": 0,
+          "pair": 2,
+          "owner": 0,
+          "step": 2,
+          "packet": true,
+          "x": -8700,
+          "y": -7300,
+          "h": 90,
+          "division": true
+        }
+      ],
+      [
+        {
+          "id": "Б1",
+          "side": 1,
+          "air": false,
+          "color": "red",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 2,
+          "step": 0,
+          "packet": true,
+          "x": 7300,
+          "y": -2100,
+          "h": 270
+        },
+        {
+          "id": "Б2",
+          "side": 1,
+          "air": false,
+          "color": "orange",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 2,
+          "step": 0,
+          "packet": true,
+          "x": 7900,
+          "y": 2100,
+          "h": 285
+        },
+        {
+          "id": "Б4",
+          "side": 1,
+          "air": true,
+          "color": "air1",
+          "groups": [
+            [
+              "carrier",
+              "carrier",
+              "carrier",
+              "carrier"
+            ]
+          ],
+          "reserve": 0,
+          "pair": 2,
+          "owner": 0,
+          "step": 2,
+          "packet": true,
+          "x": 9100,
+          "y": -4700,
+          "h": 270,
+          "division": true
+        }
+      ]
+    ]
+  },
+  {
+    "schema": 2,
+    "players": [
+      {
+        "id": 1,
+        "name": "Руслупер",
+        "form": "m"
+      },
+      {
+        "id": 2,
+        "name": "Мариша",
+        "form": "f"
+      },
+      {
+        "id": 3,
+        "name": "Игрок 3",
+        "form": "m"
+      },
+      {
+        "id": 4,
+        "name": "Игрок 4",
+        "form": "m"
+      },
+      {
+        "id": 5,
+        "name": "Игрок 5",
+        "form": "m"
+      },
+      {
+        "id": 6,
+        "name": "Игрок 6",
+        "form": "m"
+      }
+    ],
+    "name": "Шесть адмиралов · 276",
+    "speed": 24,
+    "sides": [
+      [
+        {
+          "id": "А1",
+          "side": 0,
+          "air": false,
+          "color": "green",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship"
+            ],
+            [
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 1,
+          "step": 0,
+          "packet": true,
+          "x": -6900,
+          "y": -2950,
+          "h": 90
+        },
+        {
+          "id": "А2",
+          "side": 0,
+          "air": false,
+          "color": "blue",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship"
+            ],
+            [
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 2,
+          "step": 0,
+          "packet": true,
+          "x": -6900,
+          "y": 0,
+          "h": 90
+        },
+        {
+          "id": "А3",
+          "side": 0,
+          "air": false,
+          "color": "violet",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship"
+            ],
+            [
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 3,
+          "step": 0,
+          "packet": true,
+          "x": -6900,
+          "y": 2950,
+          "h": 90
+        },
+        {
+          "id": "А4",
+          "side": 0,
+          "air": true,
+          "color": "air0",
+          "groups": [
+            [
+              "carrier",
+              "carrier",
+              "carrier",
+              "carrier"
+            ]
+          ],
+          "reserve": 0,
+          "pair": 2,
+          "owner": 0,
+          "step": 2,
+          "packet": true,
+          "x": -8700,
+          "y": -5550,
+          "h": 90,
+          "division": true
+        }
+      ],
+      [
+        {
+          "id": "Б1",
+          "side": 1,
+          "air": false,
+          "color": "red",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship"
+            ],
+            [
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 4,
+          "step": 0,
+          "packet": true,
+          "x": 7300,
+          "y": -2950,
+          "h": 270
+        },
+        {
+          "id": "Б2",
+          "side": 1,
+          "air": false,
+          "color": "orange",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship"
+            ],
+            [
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 5,
+          "step": 0,
+          "packet": true,
+          "x": 7300,
+          "y": 0,
+          "h": 270
+        },
+        {
+          "id": "Б3",
+          "side": 1,
+          "air": false,
+          "color": "white",
+          "groups": [
+            [
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship"
+            ],
+            [
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship",
+              "battleship"
+            ]
+          ],
+          "reserve": 6,
+          "pair": 2,
+          "owner": 6,
+          "step": 0,
+          "packet": true,
+          "x": 7300,
+          "y": 2950,
+          "h": 270
+        },
+        {
+          "id": "Б4",
+          "side": 1,
+          "air": true,
+          "color": "air1",
+          "groups": [
+            [
+              "carrier",
+              "carrier",
+              "carrier",
+              "carrier"
+            ]
+          ],
+          "reserve": 0,
+          "pair": 2,
+          "owner": 0,
+          "step": 2,
+          "packet": true,
+          "x": 9100,
+          "y": -5550,
+          "h": 270,
+          "division": true
+        }
+      ]
+    ]
+  }
+]
+,names=["Вместе против ИИ. По одной колонне у каждого.", "Один на один. У каждого по две колонны.", "Шесть игроков и шесть колонн.", "На каждой стороне один человек и ИИ.", "Два игрока и два автономных дивизиона НЛАК.", "Шесть игроков, 276 корпусов и два дивизиона."];
+for(const [i,d] of presets.entries()){
+ const el=document.createElement('article'),title=document.createElement('h2'),b=document.createElement('button');
+ title.textContent=d.name;b.textContent='В свободный слот';
+ el.append(title,names[i],document.createElement('br'),b);document.getElementById('items').append(el);
+ b.onclick=()=>{
+  const text=document.getElementById('status');
+  try{
+   const raw=JSON.stringify(d),store=localStorage,prefix='rost.armada.formations.';
+   let free=0;
+   for(let j=1;j<=6;j++){
+    const current=store.getItem(prefix+j);
+    if(current===raw){b.textContent='Уже в слоте '+j;b.disabled=true;return}
+    if(!free&&current===null&&store.getItem('rost.008d1a.formations.'+j)===null&&store.getItem('rost.008b.formations.'+j)===null&&store.getItem(prefix+j+'.names')===null)free=j;
+   }
+   if(!free||store.getItem(prefix+free)!==null){text.textContent='Свободного слота нет. Ничего не изменено.';return}
+   store.setItem(prefix+free,raw);b.textContent='В слоте '+free;b.disabled=true;
+   text.textContent='В конструкторе нажмите «Загрузить» в слоте '+free+'.';
+  }catch{ text.textContent='Запись недоступна. Соберите состав по инструкции.' }
+ };
+}
+</script></html>
