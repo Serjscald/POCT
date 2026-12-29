@@ -1,7 +1,7 @@
 {
-  "build": "GOAL-010",
+  "build": "GOAL-010.1",
   "careerSchema": 1,
   "channel": "rost-010",
-  "release": "010",
-  "revision": 39
+  "release": "010.1",
+  "revision": 40
 }

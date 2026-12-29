@@ -1,8 +1,8 @@
 {
-  "build": "GOAL-010",
+  "build": "GOAL-010.1",
   "careerSchema": 1,
   "channel": "rost-010",
-  "digest": "776cfe797bbc962c77d6be3676cb500899482575c8d205df0a830f3896890669",
-  "release": "010",
-  "revision": 39
+  "digest": "c8f20e4fa924ef3f5517a0496f2dc0bb0462d5d08a1f49ba83a122a10f0f4f38",
+  "release": "010.1",
+  "revision": 40
 }
