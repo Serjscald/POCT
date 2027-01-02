@@ -1,0 +1,22 @@
+{
+  "description": "РОСТ / POCT — RELEASE-012 «Люди Адмиралтейства»",
+  "display": "standalone",
+  "icons": [
+    {
+      "sizes": "192x192",
+      "src": "icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "sizes": "512x512",
+      "src": "icon-512.png",
+      "type": "image/png"
+    }
+  ],
+  "id": "./index.html",
+  "lang": "ru",
+  "name": "РОСТ · Люди Адмиралтейства · v0.12.0",
+  "scope": "./",
+  "short_name": "РОСТ 012",
+  "start_url": "./index.html?menu=1"
+}
