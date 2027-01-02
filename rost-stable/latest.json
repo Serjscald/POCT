@@ -1,23 +1,23 @@
 {
   "channel": "rost-stable",
-  "revision": 51,
+  "revision": 52,
   "routes": {
     "rost-012": {
-      "build": "GOAL-014.1",
+      "build": "GOAL-014.2M",
       "careerSchema": 1,
       "channel": "rost-012",
-      "digest": "a068f619dee67e626ebc008a9ba1222a8cc905b4d59100c6133647824eb0a864",
+      "digest": "5024a389ac08c3a7f9638ff58bdd4a22a1f72cd3b4c4648737c1972d2b08ca9c",
       "release": "014",
-      "revision": 51,
+      "revision": 52,
       "version": "0.14.0"
     },
     "rost-014": {
-      "build": "GOAL-014.1",
+      "build": "GOAL-014.2M",
       "careerSchema": 1,
       "channel": "rost-014",
-      "digest": "738a495938354a62a27817438cd5acb372b0980fd28855f3398b535ac89feb07",
+      "digest": "e8fc847a8a543ab72a62cbcca765cdb657712ddc3dd2d406a139c6f17c02aaa7",
       "release": "014",
-      "revision": 51,
+      "revision": 52,
       "version": "0.14.0"
     }
   },
