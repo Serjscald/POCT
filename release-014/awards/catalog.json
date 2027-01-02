@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "game_base": "0.6.27",
+  "status": "art_catalog_not_game_update",
+  "awards": [
+    {
+      "id": "eternal_flame",
+      "name": "Орден Вечного Пламени",
+      "category": "Императорские ордена",
+      "issuer": "Император Альмаики",
+      "degrees": [
+        "единственная"
+      ],
+      "statute": "За исключительные заслуги перед Империей и цивилизацией.",
+      "recipient": "personal",
+      "image": "icons/eternal_flame.png",
+      "source": "masters/imperial_orders.png",
+      "illustrated_degree": null,
+      "status": "art_approved_rules_preliminary"
+    },
+    {
+      "id": "flaming_sword",
+      "name": "Орден Пламенного Меча",
+      "category": "Императорские ордена",
+      "issuer": "Император Альмаики",
+      "degrees": [
+        "I",
+        "II",
+        "III",
+        "IV"
+      ],
+      "statute": "За выдающееся искусство командования, мужество и воинскую доблесть.",
+      "recipient": "personal",
+      "image": "icons/flaming_sword.png",
+      "source": "masters/imperial_orders.png",
+      "illustrated_degree": null,
+      "status": "art_approved_rules_preliminary"
+    },
+    {
+      "id": "creation",
+      "name": "Орден Созидания",
+      "category": "Императорские ордена",
+      "issuer": "Император Альмаики",
+      "degrees": [
+        "I",
+        "II",
+        "III"
+      ],
+      "statute": "За выдающиеся достижения в науке, промышленности, культуре, дипломатии и государственном управлении.",
+      "recipient": "personal",
+      "image": "icons/creation.png",
+      "source": "masters/imperial_orders.png",
+      "illustrated_degree": null,
+      "status": "art_approved_rules_preliminary"
+    },
+    {
+      "id": "military_valor",
+      "name": "Крест Воинской Доблести",
+      "category": "Вооружённые силы Альмаики",
+      "issuer": "Император или герцог в пределах делегированных полномочий",
+      "degrees": [
+        "I",
+        "II",
+        "III"
+      ],
+      "statute": "За личное мужество и исключительное исполнение воинского долга.",
+      "recipient": "personal",
+      "image": "icons/military_valor.png",
+      "source": "masters/armed_forces_awards.png",
+      "illustrated_degree": "I",
+      "status": "art_approved_rules_preliminary"
+    },
+    {
+      "id": "martial_glory",
+      "name": "Медаль Ратной Славы",
+      "category": "Вооружённые силы Альмаики",
+      "issuer": "Император или герцог в пределах делегированных полномочий",
+      "degrees": [
+        "единственная"
+      ],
+      "statute": "За участие в значимых военных кампаниях; повторно за разные кампании.",
+      "recipient": "personal",
+      "image": "icons/martial_glory.png",
+      "source": "masters/armed_forces_awards.png",
+      "illustrated_degree": null,
+      "status": "art_approved_rules_preliminary"
+    },
+    {
+      "id": "faultless_service",
+      "name": "Знак Безупречной Службы",
+      "category": "Вооружённые силы Альмаики",
+      "issuer": "Император или герцог в пределах делегированных полномочий",
+      "degrees": [
+        "X",
+        "XX",
+        "XXX",
+        "XL",
+        "L"
+      ],
+      "statute": "За продолжительную и безупречную службу: 10, 20, 30, 40 и 50 лет.",
+      "recipient": "personal",
+      "image": "icons/faultless_service.png",
+      "source": "masters/armed_forces_awards.png",
+      "illustrated_degree": "XXX",
+      "status": "art_approved_rules_preliminary"
+    },
+    {
+      "id": "velrina_order",
+      "name": "Орден Вельрины",
+      "category": "Герцогство Вельрина",
+      "issuer": "Действующий сюзерен",
+      "degrees": [
+        "I",
+        "II",
+        "III"
+      ],
+      "statute": "За исключительные заслуги перед герцогством.",
+      "recipient": "personal",
+      "image": "icons/velrina_order.png",
+      "source": "masters/velrina_awards.png",
+      "illustrated_degree": "I",
+      "status": "art_approved_rules_preliminary"
+    },
+    {
+      "id": "loyalty",
+      "name": "Медаль Верности",
+      "category": "Герцогство Вельрина",
+      "issuer": "Действующий сюзерен",
+      "degrees": [
+        "единственная"
+      ],
+      "statute": "За преданность герцогству, добросовестное исполнение обязанностей и особые заслуги.",
+      "recipient": "personal",
+      "image": "icons/loyalty.png",
+      "source": "masters/velrina_awards.png",
+      "illustrated_degree": null,
+      "status": "art_approved_rules_preliminary"
+    },
+    {
+      "id": "velrina_glory",
+      "name": "Печать Славы Вельрины",
+      "category": "Герцогство Вельрина",
+      "issuer": "Действующий сюзерен",
+      "degrees": [
+        "единственная"
+      ],
+      "statute": "Коллективное отличие кораблей, соединений, станций и предприятий.",
+      "recipient": "collective",
+      "image": "icons/velrina_glory.png",
+      "source": "masters/velrina_awards.png",
+      "illustrated_degree": null,
+      "status": "art_approved_rules_preliminary"
+    }
+  ]
+}

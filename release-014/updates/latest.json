@@ -1,0 +1,10 @@
+{
+  "atlas": "LORE-013A",
+  "build": "GOAL-014.1",
+  "careerSchema": 1,
+  "channel": "rost-014",
+  "digest": "e0151e32e94094dcc5bc391dc87a82a19054bc256bd57bc4b7a5741c4e56b2c6",
+  "release": "014",
+  "revision": 50,
+  "version": "0.14.0"
+}

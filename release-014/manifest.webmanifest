@@ -1,0 +1,22 @@
+{
+  "description": "Автономная игра РОСТ / POCT · RELEASE-014",
+  "display": "standalone",
+  "icons": [
+    {
+      "sizes": "192x192",
+      "src": "icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "sizes": "512x512",
+      "src": "icon-512.png",
+      "type": "image/png"
+    }
+  ],
+  "id": "./index.html",
+  "lang": "ru",
+  "name": "РОСТ · Навигация живой Империи · 50.1",
+  "scope": "./",
+  "short_name": "РОСТ 50.1",
+  "start_url": "./index.html"
+}
