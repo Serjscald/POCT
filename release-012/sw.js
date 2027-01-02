@@ -36,7 +36,9 @@ async function installEdition(v,notify){
  const check=()=>{if(Date.now()>deadline)throw Error('Время установки истекло. Откройте игру снова и повторите попытку по Wi-Fi.')};
  async function download(url){
   check();
-  const ac=new AbortController(),timer=setTimeout(()=>ac.abort(),Math.min(24000,Math.max(1,deadline-Date.now())));
+  const ac=new AbortController();
+  const remaining=Math.max(1,deadline-Date.now());
+  const timer=setTimeout(()=>ac.abort(),url.pathname.endsWith('.json')?Math.min(30000,remaining):remaining);
   try{
    const response=await fetch(url,{cache:'no-store',redirect:'error',signal:ac.signal});
    if(!response.ok)throw Error('HTTP '+response.status);
